@@ -8,67 +8,73 @@ import axios from 'axios';
 import moment from 'moment-timezone';
 
 global.owner = [
-  ['573113406369', 'Bajo Bots', true],
-  ['584146277368', 'Barboza Mod', true],
-  ['5355699866', 'Carlos', true],
-  ['261271484104740'],
-  ['573113406369@s.whatsapp.net', 'Bajo', true],
-['573505355555'],
-['79706707783766'],
-['37405524500701']
-] 
+  ['51916441521', 'Egoísta 👑', true]
+]
 
-global.mods = [] 
+global.mods = []
 global.prems = []
+
+// 👑 Solo Stellar
 global.APIs = {
-  xteam: 'https://api.xteam.xyz', 
-  nrtm: 'https://fg-nrtm.ddns.net',
-  bg: 'http://bochil.ddns.net',
-  fgmods: 'https://api-fgmods.ddns.net'
+  stellar: 'https://api.stellarwa.xyz'
 }
 global.APIKeys = {
-  'https://api.xteam.xyz': 'd90a9e986e18778b',
-  'https://zenzapis.xyz': '675e34de8a', 
-  'https://api-fgmods.ddns.net': 'TU-APIKEY'
+  'https://api.stellarwa.xyz': 'Egoista-Stellar'
+}
+global.api = {
+  url: 'https://api.stellarwa.xyz',
+  key: 'Egoista-Stellar'
 }
 
 // Sticker WM & prefijo
-global.prefijo = ""; // déjalo en blanco para multi - prefijo
-global.packname = "𝐤𝐚𝐧𝐞𝐤𝐢 𝐛𝐨𝐭 𝐯𝟏 | Bajo ν1";
-global.footer = "> Bʏ Bᴀᴊᴏ Bᴏᴛs ~";
-global.wm = "𝐤𝐚𝐧𝐞𝐤𝐢 𝐛𝐨𝐭 𝐯𝟏 | Bajo ν1";
-global.author = " 𝐤𝐚𝐧𝐞𝐤𝐢 𝐛𝐨𝐭 𝐯𝟏  ~"
+global.prefijo = ""; // déjalo en blanco para multi-prefijo
+global.packname = "💜 𝐄𝐠𝐨𝐢́𝐬𝐭𝐚 𝐁𝐨𝐭 👑";
+global.footer = "> By Egoísta Bot 👑";
+global.wm = "💜 𝐄𝐠𝐨𝐢́𝐬𝐭𝐚 𝐁𝐨𝐭 👑";
+global.author = "💜 𝐄𝐠𝐨𝐢́𝐬𝐭𝐚 𝐁𝐨𝐭 👑"
+global.botname = '💜 𝐄𝐠𝐨𝐢́𝐬𝐭𝐚 𝐁𝐨𝐭 👑'
+global.namebot = '💜 𝐄𝐠𝐨𝐢́𝐬𝐭𝐚 𝐁𝐨𝐭 👑'
+global.dev = '© Powered by Egoísta 👑'
+
 global.link = 'https://chat.whatsapp.com/IVgxD0TWWuSA0lVoexudIS';
-global.logo = 'https://qu.ax/tyxJP.jpg'; 
-global.botname = '☠️ 𝗞𝗮𝗻𝗲𝗸𝗶𝗕𝗼𝘁-𝗠𝗗 ☠️'
+global.logo = 'https://files.evogb.win/yoMAez.jpg';
+global.banner = 'https://files.evogb.win/yoMAez.jpg';
+global.banner2 = 'https://files.evogb.win/yoMAez.jpg';
+global.icon = 'https://files.evogb.win/yoMAez.jpg';
+global.currency = 'Coins'
 
-global.canalreg = '120363417208139711@boletin informativo'
-
-global.namecanal = '𝐊𝐀𝐍𝐄𝐊𝐈𝐁𝐎𝐓-𝐌𝐃'
+global.canalreg = '120363417208139711@newsletter'
+global.namecanal = '💜 𝐄𝐆𝐎𝐈́𝐒𝐓𝐀 𝐁𝐎𝐓 👑'
 global.canal = 'https://whatsapp.com/channel/0029Vb63Kf9KwqSQLOQOtk3N'
-global.idcanal = '120363419009027760@boletin informativo'
+global.idcanal = '120363419009027760@newsletter'
 
 global.ch = {
-cap1: '120363419009027760@newsletter',
+  cap1: '120363419009027760@newsletter',
+}
+global.my = {
+  ch: '120363419009027760@newsletter',
+  name: '꒰ 💜 𝐄𝐠𝐨𝐢́𝐬𝐭𝐚 𝐁𝐨𝐭 👑 ꒱'
 }
 
-global.wait = "\`Cargando . . . Espera un momento.\`"
+global.wait = "`Cargando... Espera un momento.`"
 global.rwait = '⌛'
-global.dmoji = '🤭'
+global.dmoji = '💜'
 global.done = '✅'
-global.error = '❌' 
-global.xmoji = '🔥' 
+global.error = '❌'
+global.xmoji = '👑'
+
 //############
-global.imagen = fs.readFileSync('./src/img.jpg');
+try { global.imagen = fs.readFileSync('./src/img.jpg'); } catch { global.imagen = null; }
 global.cheerio = cheerio;
 global.fs = fs;
 global.fetch = fetch;
 global.axios = axios;
 global.moment = moment;
 //############
-global.jadi = "Data/Sesiones/Subbots"
-global.Sesion = "Data/Sesiones/Principal"
-global.dbname = "Data/database.json"
+global.jadi = "sessions/session-sub"
+global.Sesion = "sessions/session-bot"
+global.sessions = "sessions/session-bot"
+global.dbname = "lib/datos.json"
 
 //Tiempo del bot
 global.d = new Date(new Date + 3600000)
@@ -78,8 +84,8 @@ global.fecha = d.toLocaleDateString('es', { day: 'numeric', month: 'numeric', ye
 global.mes = d.toLocaleDateString('es', { month: 'long' })
 global.año = d.toLocaleDateString('es', { year: 'numeric' })
 global.tiempo = d.toLocaleString('en-US', { hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: true })
-global.botdate = `⫹⫺ Date :  ${moment.tz('America/Los_Angeles').format('DD/MM/YY')}` //Asia/Jakarta
-global.bottime = `𝗧 𝗜 𝗠 𝗘 : ${moment.tz('America/Los_Angeles').format('HH:mm:ss')}`
+global.botdate = `⫹⫺ Date :  ${moment.tz('America/Lima').format('DD/MM/YY')}`
+global.bottime = `𝗧 𝗜 𝗠 𝗘 : ${moment.tz('America/Lima').format('HH:mm:ss')}`
 
 global.multiplier = 250
 global.maxwarn = '2' // máxima advertencias
